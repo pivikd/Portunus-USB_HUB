@@ -517,7 +517,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -542,7 +542,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.4,
         "tuning_profile": ""
       }
     ],
@@ -699,7 +699,7 @@
         "uuid": "528dc59a-e009-4fc2-b6b9-5f63d205833c"
       }
     ],
-    "used_designators": "#PWR1-22,C1-9,D3-9,J1-4,R3-10,U1-7,Y1",
+    "used_designators": "#PWR1-22,C1-9,C11-19,D3-9,J1-4,R3-13,U1-9,Y1",
     "variants": []
   },
   "sheets": [
