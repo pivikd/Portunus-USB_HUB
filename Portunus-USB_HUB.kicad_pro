@@ -153,7 +153,7 @@
         "max_error": 0.005,
         "min_clearance": 0.1,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -535,14 +535,21 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.1,
-        "diff_pair_gap": 0.1,
-        "diff_pair_width": 0.55,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.43,
         "name": "D_line",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(0, 194, 0)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.43,
+        "tuning_profile": ""
+      },
+      {
+        "name": "LED",
+        "pcb_color": "rgb(255, 153, 0)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
         "tuning_profile": ""
       }
     ],
@@ -555,6 +562,10 @@
       {
         "netclass": "D_line",
         "pattern": "/D*"
+      },
+      {
+        "netclass": "LED",
+        "pattern": "/LED*"
       }
     ]
   },
@@ -699,7 +710,7 @@
         "uuid": "528dc59a-e009-4fc2-b6b9-5f63d205833c"
       }
     ],
-    "used_designators": "#PWR1-22,C1-9,C11-19,D3-9,J1-4,R3-13,U1-9,Y1",
+    "used_designators": "#PWR1-22,C1-9,C11-19,D3-9,J1-4,R3-14,U1-9,Y1",
     "variants": []
   },
   "sheets": [

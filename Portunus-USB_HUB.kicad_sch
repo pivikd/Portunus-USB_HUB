@@ -3793,6 +3793,12 @@
 		(uuid "654bb44d-a5cc-4828-8b31-cb3a79f17d3f")
 	)
 	(junction
+		(at 214.63 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66323b28-9084-492f-b1e3-759f46ea9709")
+	)
+	(junction
 		(at 205.74 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3851,6 +3857,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a366c4ef-387b-4311-8d85-46de5214e6f8")
+	)
+	(junction
+		(at 214.63 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a80ec581-ea5f-4434-aef2-a50f0e12c183")
 	)
 	(junction
 		(at 193.04 144.78)
@@ -3917,18 +3929,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ced33078-5712-4396-a68d-141b5d2712c7")
-	)
-	(junction
-		(at 214.63 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5513b7c-b9f1-4c84-a8a0-e9687a154eaa")
-	)
-	(junction
-		(at 214.63 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd6805c2-2347-438b-b705-4ea0207ef5ba")
 	)
 	(junction
 		(at 78.74 132.08)
@@ -4624,16 +4624,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 68.58) (xy 214.63 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ae1e795-ac63-49af-9870-6a0a4b8401f5")
-	)
-	(wire
-		(pts
 			(xy 140.97 81.28) (xy 144.78 81.28)
 		)
 		(stroke
@@ -4831,6 +4821,16 @@
 			(type default)
 		)
 		(uuid "90dd0a36-316e-4452-a76d-09a11e32051a")
+	)
+	(wire
+		(pts
+			(xy 214.63 68.58) (xy 214.63 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92f2a052-6afc-4cd0-b345-428ee5d25b63")
 	)
 	(wire
 		(pts
@@ -5081,16 +5081,6 @@
 			(type default)
 		)
 		(uuid "bd8bf2e6-109d-4882-bc49-a943e29b5608")
-	)
-	(wire
-		(pts
-			(xy 189.23 66.04) (xy 198.12 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf964ba9-4917-4766-a581-33a72ef32577")
 	)
 	(wire
 		(pts
@@ -5474,6 +5464,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 66.04) (xy 198.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f873e42d-9072-4589-b488-19e1d25e64ef")
+	)
+	(wire
+		(pts
 			(xy 214.63 54.61) (xy 214.63 66.04)
 		)
 		(stroke
@@ -5511,6 +5511,16 @@
 			(type default)
 		)
 		(uuid "fecaeef2-cbbb-4f23-9bb4-a499f63d3fc2")
+	)
+	(label "LED_R4"
+		(at 195.58 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "07b13d22-55e0-43d8-a991-ac1150adcd38")
 	)
 	(label "3V3"
 		(at 241.3 125.73 180)
@@ -5552,6 +5562,16 @@
 		)
 		(uuid "1accf15b-51c3-4a1e-89b9-74ab4a3b73ae")
 	)
+	(label "LED_R2"
+		(at 195.58 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25387e2f-7a9b-4f99-99dd-06b22124a61c")
+	)
 	(label "VB"
 		(at 88.9 67.31 0)
 		(effects
@@ -5562,6 +5582,16 @@
 		)
 		(uuid "25eb8739-c4bf-4cbf-8271-53e881e99cac")
 	)
+	(label "LED_G3"
+		(at 195.58 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2728c44e-a33b-458f-9748-7b70d6ba2708")
+	)
 	(label "DO2-"
 		(at 114.3 87.63 180)
 		(effects
@@ -5571,6 +5601,16 @@
 			(justify right bottom)
 		)
 		(uuid "2b5c9e41-5932-4091-b5f7-71f3f783ccce")
+	)
+	(label "LED_G1"
+		(at 195.58 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2dc98266-fb7f-43bc-95bc-b94ff089039c")
 	)
 	(label "D1+"
 		(at 92.71 72.39 0)
@@ -5611,6 +5651,16 @@
 			(justify right bottom)
 		)
 		(uuid "4194f97c-ed54-4963-b86d-db1ce07375b3")
+	)
+	(label "LED_R3"
+		(at 195.58 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a946663-8440-4e78-829d-5ac55606a206")
 	)
 	(label "D2+"
 		(at 88.9 80.01 0)
@@ -5672,6 +5722,16 @@
 		)
 		(uuid "6b429a2c-35f2-464a-9857-c03774f8c33b")
 	)
+	(label "LED_G2"
+		(at 195.58 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c6005c0-e575-49da-a59a-5c9662c423b0")
+	)
 	(label "D4-"
 		(at 88.9 121.92 0)
 		(effects
@@ -5712,6 +5772,16 @@
 		)
 		(uuid "75eed618-e7d8-433d-a82a-fddb15684ec7")
 	)
+	(label "LED_G4"
+		(at 195.58 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "781be319-a28b-4299-9873-9267addc808b")
+	)
 	(label "DO2-"
 		(at 194.31 63.5 180)
 		(effects
@@ -5741,6 +5811,16 @@
 			(justify left bottom)
 		)
 		(uuid "82bf236e-d425-4daa-b660-6d19d994d264")
+	)
+	(label "LED_R1"
+		(at 195.58 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "857e0afc-acd5-4b83-910b-7b931225dd82")
 	)
 	(label "VB"
 		(at 88.9 109.22 0)
